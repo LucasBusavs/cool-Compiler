@@ -60,3 +60,14 @@ PA4/core
 PA4/*.d
 PA4/*.o
 PA4/*.s
+
+# PA5 - somente fontes locais do alvo SRC
+/PA5/*
+!/PA5/README
+!/PA5/example.cl
+!/PA5/cgen.cc
+!/PA5/cgen.h
+!/PA5/cgen_supp.cc
+!/PA5/cool-tree.h
+!/PA5/cool-tree.handcode.h
+!/PA5/emit.h
